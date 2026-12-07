@@ -75,3 +75,4 @@ D:\Projects\edQuest Assignment\StudentManagementAPI\obj\Debug\net10.0\refint\Stu
 D:\Projects\edQuest Assignment\StudentManagementAPI\obj\Debug\net10.0\StudentManagementAPI.pdb
 D:\Projects\edQuest Assignment\StudentManagementAPI\obj\Debug\net10.0\StudentManagementAPI.genruntimeconfig.cache
 D:\Projects\edQuest Assignment\StudentManagementAPI\obj\Debug\net10.0\ref\StudentManagementAPI.dll
+D:\Projects\edQuest Assignment\StudentManagementAPI\obj\Debug\net10.0\StudentManagementAPI.sourcelink.json
